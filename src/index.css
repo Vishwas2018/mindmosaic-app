@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+}
+body, #root {
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Nunito', 'Sora', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #F5F3FF 0%, #FAFBFE 50%, #FFF7ED 100%);
+  color: #1E1B4B;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', 'Nunito', system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: linear-gradient(to bottom, #EEF2FF, #F5F3FF);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #A5B4FC, #C4B5FD);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #818CF8, #A78BFA);
+}
+
+*:focus-visible {
+  outline: 3px solid #818CF8;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+input[type="checkbox"] {
+  accent-color: #6366F1;
+}
+
+button, a, input, select, textarea {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: var(--motion-page);
+  transition-timing-function: var(--ease-standard);
+}
+
+::selection {
+  background: #C7D2FE;
+  color: #3730A3;
+}
+
+@keyframes heroZoom {
+  0% { transform: scale(1.02); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1.02); }
+}
+
+.animate-heroZoom {
+  animation: heroZoom 14s ease-in-out infinite;
+  will-change: transform;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  transform: translateY(-150%);
+  background: #fff;
+  color: #1A1F36;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #E4E8F1;
+  box-shadow: var(--shadow-sm);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-heroZoom {
+    animation: none;
+    transform: none;
+  }
+}

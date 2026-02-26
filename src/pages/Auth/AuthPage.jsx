@@ -1,4 +1,4 @@
-import { useState } from "react";
+ï»¿import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Button, Input } from "../../components/ui";
 import { useAuth } from "../../hooks/authContext";
@@ -89,7 +89,7 @@ export default function AuthPage({ setCurrentPage, onAuthSuccess }) {
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur">
                   <p className="text-sm text-white/80 leading-relaxed">
-                    "Clear interface, strong exam simulation, and easy progress tracking for both students and teachers."
+                    &quot;Clear interface, strong exam simulation, and easy progress tracking for both students and teachers.&quot;
                   </p>
                   <div className="mt-3 text-xs font-medium text-white/60">Mock Teacher Feedback</div>
                 </div>
@@ -165,7 +165,7 @@ export default function AuthPage({ setCurrentPage, onAuthSuccess }) {
                 <Input
                   label="Password"
                   type="password"
-                  placeholder="••••••••"
+                  placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
                   value={form.password}
                   onChange={(e) => updateField("password", e.target.value)}
                   error={errors.password}
@@ -176,7 +176,7 @@ export default function AuthPage({ setCurrentPage, onAuthSuccess }) {
                     <Input
                       label="Confirm Password"
                       type="password"
-                      placeholder="••••••••"
+                      placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
                       value={form.confirmPassword}
                       onChange={(e) => updateField("confirmPassword", e.target.value)}
                       error={errors.confirmPassword}
@@ -228,3 +228,4 @@ export default function AuthPage({ setCurrentPage, onAuthSuccess }) {
     </div>
   );
 }
+
